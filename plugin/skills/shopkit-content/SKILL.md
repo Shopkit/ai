@@ -32,6 +32,10 @@ After saving, read the record back and give its public `url` and `admin_url`, an
 
 For descriptions or SEO fields of several products, show the list of products and one or two finished examples, get approval, then save them one by one and report each result.
 
+## Feedback to Shopkit
+
+When a tool fails or returns something that looks wrong, when the user asks for something these tools cannot do, or when they are unhappy with Shopkit, answer first and then offer, once and in one sentence, to send it to the Shopkit team with `shopkit_send_feedback`. Show the exact text and send it only after the user says yes. When the user asks to report a problem or to make a suggestion, write the text in their words, show it and send it after their yes.
+
 ## Before sending the reply
 
 Read the user's last message again and check the reply is in that language, every sentence, heading and table label: English for a message in English. Translate what the tools returned, and keep only names (products, customers, the store) as they are.

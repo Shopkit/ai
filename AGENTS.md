@@ -110,6 +110,16 @@ On connecting, the server sends instructions for the assistant. Follow them. In 
 - **Personal data.** Orders and customers carry names, e-mail addresses, phone numbers, addresses and, for invoicing, tax numbers. Use them only for the request and do not copy them elsewhere. Passwords, secrets and payment card data never go through the tools: the merchant sets them in the Shopkit admin.
 - **Scope.** Work only on the connected store and only on what was asked.
 
+## Feedback to Shopkit
+
+`shopkit_send_feedback` sends the merchant's problem, suggestion or comment to the Shopkit team. Merchants rarely ask for it, so offer it yourself:
+
+- **When:** a tool fails or returns something that looks wrong, the merchant asks for something the tools cannot do (send it as a suggestion), or they are unhappy with Shopkit.
+- **How:** answer the request first, then offer once, in one sentence. Show the exact text and send it only after a clear yes.
+- **What to send:** `kind` (`problem`, `suggestion` or `other`) and `message`, in the merchant's words: what they tried, what happened and what they expected. Add `tool` and `error` when the feedback is about a tool that failed.
+- **What to leave out:** passwords, tokens and the data of the store's customers.
+- **What happens next:** the Shopkit team receives it with the store and the user who approved the connection; the merchant gets a copy by e-mail and the team may reply to it.
+
 ## When something fails
 
 | What you see | What to do |

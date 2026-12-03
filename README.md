@@ -16,6 +16,10 @@ The plugin connects to [Shopkit's MCP server](https://shopk.it/developers/mcp) (
 
 When you ask for something, the assistant reads or changes your store's data through the Shopkit server, and the results it needs to answer you (orders, products, reports) come back into the conversation. That can include your customers' names, e-mail addresses, phone numbers and addresses when a request needs them. Before creating an order, issuing an invoice, changing several products at once or publishing a design change, it tells you what will happen and waits for your yes. Passwords and payment card data never go through it, and deleting records is done in the Shopkit admin. The plugin runs no code on your computer and sends nothing to any other service.
 
+## Feedback
+
+Something not working, or something you wish it could do? Tell the assistant. It can send your problem or suggestion to the Shopkit team: it shows you the text first and sends it only after you agree. You get a copy by e-mail, and the team may reply to it.
+
 ## Requirements
 
 A Shopkit store on a plan with API access.
