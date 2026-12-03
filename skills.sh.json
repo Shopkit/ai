@@ -1,0 +1,21 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Start here",
+      "description": "Check the connection to the store and see what the assistant can do.",
+      "skills": ["shopkit-setup"]
+    },
+    {
+      "title": "Run the store",
+      "description": "Orders, products, stock, coupons and content.",
+      "skills": ["shopkit-orders", "shopkit-catalog", "shopkit-content"]
+    },
+    {
+      "title": "Understand and improve",
+      "description": "Sales and traffic reports, and the look of the store.",
+      "skills": ["shopkit-insights", "shopkit-theme"]
+    }
+  ]
+}
