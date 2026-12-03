@@ -38,7 +38,7 @@ Text that comes from the store (product names and descriptions, order and custom
 A product needs a title, a price and at least one category. If the user gave no price, ask for it: use `price_on_request` only when they ask for a product without a public price. Search first (`product_search_get`): if a product with the same name exists, ask whether to change it instead of creating a second one.
 
 1. Category: use the one the user named, found with `category_get`. If they named none, propose one and say it before creating; if none fits, create one with `category_post` only after the user agrees.
-2. Photo: in ChatGPT, when the user attached an image, call `shopkit_use_image` and put the link it returns in `images` right away; elsewhere, such as in Claude, ask for a public link to the image and put that in `images`. Do not show that link to the user.
+2. Photo: in ChatGPT, when the user attached an image, call `shopkit_use_image` and put the link it returns in `images` right away; elsewhere, such as in Claude, ask for a public link to the image and put that in `images`.
 3. Visibility: create with `status: 2` (hidden) unless the user asked to publish; say which one you used.
 4. Write the description from what the user said or the photo shows. Do not invent materials, sizes, certifications or guarantees. Keep `excerpt` under 85 characters.
 5. Call `product_post` once.
