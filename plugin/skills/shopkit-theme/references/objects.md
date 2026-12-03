@@ -22,7 +22,7 @@ Ids come from the store: images from `media_get` (the media id), categories from
 
 ## Homepage blocks
 
-`homepage_blocks`: `{"title": "", "description": "", "icon": "icon-1.svg"}` with icons `icon-1.svg` to `icon-12.svg`. A theme shows at most three blocks.
+`homepage_blocks`: a list of items `{"title": "", "description": "", "icon": "icon-1.svg"}` with icons `icon-1.svg` to `icon-12.svg`. A theme shows at most three blocks.
 
 ## Popups
 
