@@ -1,0 +1,29 @@
+{
+  "name": "shopkit",
+  "displayName": "Shopkit",
+  "version": "1.0.1",
+  "description": "Run a Shopkit online store by conversation: orders, products, stock, prices, coupons, content, sales reports and theme.",
+  "icon": "./assets/icon.png",
+  "author": {
+    "name": "Shopkit",
+    "url": "https://shopk.it"
+  },
+  "homepage": "https://shopk.it",
+  "repository": "https://github.com/Shopkit/ai",
+  "privacyPolicyUrl": "https://shopk.it/privacy-policy",
+  "termsOfServiceUrl": "https://shopk.it/terms",
+  "supportUrl": "https://shopk.it/support",
+  "documentationUrl": "https://shopk.it/developers/mcp",
+  "keywords": [
+    "shopkit",
+    "ecommerce",
+    "online store",
+    "orders",
+    "products",
+    "inventory",
+    "coupons",
+    "sales reports",
+    "store design",
+    "portugal"
+  ]
+}
