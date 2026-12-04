@@ -1,0 +1,17 @@
+{
+  "name": "shopkit",
+  "owner": {
+    "name": "Shopkit",
+    "email": "support@shopk.it"
+  },
+  "metadata": {
+    "description": "The official Shopkit plugin: skills and the Shopkit MCP server, to run a Shopkit online store by conversation."
+  },
+  "plugins": [
+    {
+      "name": "shopkit",
+      "source": "./plugin",
+      "description": "Run a Shopkit online store by conversation: orders, products, stock, prices, coupons, content, sales reports and theme."
+    }
+  ]
+}

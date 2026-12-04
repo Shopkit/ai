@@ -30,3 +30,4 @@ A Shopkit store on a plan with API access.
 - Help: https://shopk.it/support
 - Privacy policy: https://shopk.it/privacy-policy#assistentes-ia
 - Terms: https://shopk.it/terms
+- License: MIT, see `LICENSE`. The Shopkit name and logo are trademarks of Shopkit.

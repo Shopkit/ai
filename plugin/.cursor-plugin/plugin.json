@@ -1,0 +1,26 @@
+{
+  "name": "shopkit",
+  "displayName": "Shopkit",
+  "version": "1.0.1",
+  "description": "Run a Shopkit online store by conversation: orders, products, stock, prices, coupons, content, sales reports and theme.",
+  "author": {
+    "name": "Shopkit"
+  },
+  "homepage": "https://shopk.it/developers/mcp",
+  "repository": "https://github.com/Shopkit/ai",
+  "license": "MIT",
+  "keywords": [
+    "shopkit",
+    "ecommerce",
+    "online store",
+    "orders",
+    "products",
+    "inventory",
+    "coupons",
+    "sales reports",
+    "store design",
+    "portugal"
+  ],
+  "logo": "https://raw.githubusercontent.com/Shopkit/ai/main/assets/logo.png",
+  "mcpServers": "./.mcp.json"
+}
