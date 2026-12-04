@@ -3,7 +3,7 @@
   "displayName": "Shopkit",
   "version": "1.0.1",
   "description": "Run a Shopkit online store by conversation: orders, products, stock, prices, coupons, content, sales reports and theme.",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Shopkit",
     "url": "https://shopk.it"

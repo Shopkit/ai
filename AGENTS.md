@@ -24,9 +24,9 @@ AGENTS.md                      this file (CLAUDE.md points to it)
 README.md                      what the plugin does, for merchants
 plugin/
   .claude-plugin/plugin.json   plugin manifest
+  .claude-plugin/icon.png      listing icon
   .mcp.json                    the MCP server the plugin connects to
   skills/<name>/SKILL.md       one workflow per kind of request
-  assets/                      icons
 ```
 
 ## Connect
